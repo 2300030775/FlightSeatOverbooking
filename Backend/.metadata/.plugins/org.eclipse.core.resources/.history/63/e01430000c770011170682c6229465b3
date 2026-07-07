@@ -1,0 +1,5 @@
+package com.airline.overbooking.repository;
+
+public class AdminRepository {
+
+}

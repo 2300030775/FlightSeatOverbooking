@@ -1,0 +1,5 @@
+package com.airline.overbooking.service;
+
+public class PassengerService {
+
+}

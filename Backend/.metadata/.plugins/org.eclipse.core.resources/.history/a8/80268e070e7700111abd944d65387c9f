@@ -1,0 +1,5 @@
+package com.airline.overbooking.controller;
+
+public class FlightController {
+
+}

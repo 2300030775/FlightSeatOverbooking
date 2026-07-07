@@ -1,0 +1,5 @@
+package com.airline.overbooking.exception;
+
+public class ErrorResponse {
+
+}
